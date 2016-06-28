@@ -203,4 +203,4 @@ Wow, that's a big improvement, right? Note that some of functions is not mention
 ##Where to go from here
 Through this part, we understand how to make a datasource class for tableview and make it work even in case of many types of TableViewCell. In the [next part](http://github.com), you'll look at how to use it in case of fetching data items from network and implement loading more feature.
 
-In the meantime, if you have any questions, please leave a comment bellow!
+In the meantime, if you have any questions, please leave a comment bellow! And if you feel this article could be helpful, don't forget to star it on [Github](https://github.com/toandk/DataSource-TableView)
